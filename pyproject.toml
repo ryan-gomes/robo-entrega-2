@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robo-entrega-2"
+version = "2.0.0"
+description = "Solução com programação dinâmica do Projeto do Robô - Entrega 2"
+requires-python = ">=3.10"
+
+[project.scripts]
+robo = "robo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
